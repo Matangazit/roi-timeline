@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Future of Israel 2032 — Timeline</title>
+<title>Future of Israel 2033 — Timeline</title>
 <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Merriweather:ital@0;1&display=swap" rel="stylesheet">
 <style>
   :root {
@@ -38,7 +38,6 @@
     overflow-x: hidden;
   }
 
-  /* Scenario selector */
   .scenario-nav {
     position: sticky;
     top: 0;
@@ -68,14 +67,11 @@
   }
 
   .scenario-tab:hover { color: var(--white); }
-  .scenario-tab.active { color: var(--teal); border-bottom-color: var(--teal); }
+  .scenario-tab.s1.active { color: #3F7BBB; border-bottom-color: #3F7BBB; }
+  .scenario-tab.s2.active { color: #3A7A32; border-bottom-color: #3A7A32; }
+  .scenario-tab.s3.active { color: #AB86CE; border-bottom-color: #AB86CE; }
+  .scenario-tab.s4.active { color: #E58425; border-bottom-color: #E58425; }
 
-  .scenario-tab.s1.active { color: #5DC8A0; border-bottom-color: #5DC8A0; }
-  .scenario-tab.s2.active { color: #E58425; border-bottom-color: #E58425; }
-  .scenario-tab.s3.active { color: #C04A3A; border-bottom-color: #C04A3A; }
-  .scenario-tab.s4.active { color: #AB86CE; border-bottom-color: #AB86CE; }
-
-  /* Page header */
   .page-header {
     padding: 48px 40px 0;
     display: flex;
@@ -96,15 +92,9 @@
     gap: 8px;
   }
 
-  .polly-hex {
-    width: 20px;
-    height: 20px;
-  }
+  .polly-hex { width: 20px; height: 20px; }
 
-  .page-title {
-    text-align: right;
-  }
-
+  .page-title { text-align: right; }
   .page-title h1 {
     font-size: 13px;
     font-weight: 300;
@@ -113,7 +103,6 @@
     text-transform: uppercase;
     margin-bottom: 4px;
   }
-
   .page-title h2 {
     font-size: 11px;
     font-weight: 300;
@@ -121,30 +110,8 @@
     letter-spacing: 0.04em;
   }
 
-  /* Scenario panel */
   .scenario-panel { display: none; padding: 40px; }
   .scenario-panel.active { display: block; }
-
-  .scenario-header {
-    margin-bottom: 48px;
-    padding-bottom: 32px;
-    border-bottom: 0.5px solid var(--border2);
-    display: flex;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 24px;
-  }
-
-  .scenario-num {
-    font-size: 80px;
-    font-weight: 700;
-    line-height: 1;
-    opacity: 0.06;
-    position: absolute;
-    top: 40px;
-    left: 40px;
-    pointer-events: none;
-  }
 
   .scenario-name {
     font-size: 32px;
@@ -168,10 +135,7 @@
     text-transform: uppercase;
   }
 
-  /* Timeline */
-  .timeline-section {
-    margin-bottom: 56px;
-  }
+  .timeline-section { margin-bottom: 56px; }
 
   .section-label {
     font-size: 11px;
@@ -192,7 +156,6 @@
     background: var(--border2);
   }
 
-  /* Horizontal timeline track */
   .timeline-track {
     position: relative;
     padding: 0 0 48px;
@@ -220,16 +183,6 @@
     padding-bottom: 12px;
     border-bottom: 0.5px solid var(--border2);
     text-align: center;
-  }
-
-  .year-line {
-    position: absolute;
-    top: 0;
-    left: 50%;
-    width: 0.5px;
-    height: 100%;
-    background: var(--border);
-    transform: translateX(-50%);
   }
 
   .events-row {
@@ -268,7 +221,6 @@
   }
 
   .event-card:hover {
-    border-color: var(--border2);
     background: var(--dark3);
     transform: translateY(-2px);
   }
@@ -304,7 +256,6 @@
     opacity: 0.6;
   }
 
-  /* Empty state */
   .empty-col {
     height: 80px;
     border: 0.5px dashed var(--border);
@@ -319,7 +270,6 @@
     color: rgba(255,255,255,0.15);
   }
 
-  /* Legend */
   .legend {
     display: flex;
     gap: 20px;
@@ -341,7 +291,6 @@
     border-radius: 1px;
   }
 
-  /* Add entry button */
   .add-btn {
     display: inline-flex;
     align-items: center;
@@ -360,7 +309,6 @@
 
   .add-btn:hover { border-color: var(--teal); color: var(--teal); }
 
-  /* Edit modal */
   .modal-overlay {
     position: fixed;
     inset: 0;
@@ -432,7 +380,6 @@
   }
 
   .modal textarea { resize: vertical; min-height: 80px; }
-
   .modal select option { background: var(--dark2); }
 
   .modal-actions {
@@ -477,12 +424,10 @@
     margin-right: auto;
   }
 
-  /* Scrollbar */
   .timeline-track::-webkit-scrollbar { height: 4px; }
   .timeline-track::-webkit-scrollbar-track { background: transparent; }
   .timeline-track::-webkit-scrollbar-thumb { background: var(--border2); border-radius: 2px; }
 
-  /* Print / export hint */
   .export-bar {
     position: fixed;
     bottom: 24px;
@@ -532,18 +477,16 @@
     PollyLabs
   </div>
   <div class="page-title">
-    <h1>Future of Israel 2032 — ROI Summit</h1>
+    <h1>Future of Israel 2033 — ROI Summit</h1>
     <h2>Group Timeline</h2>
   </div>
 </div>
 
-<!-- SCENARIO PANELS -->
-<div id="panel-0" class="scenario-panel active" data-color="#5DC8A0"></div>
-<div id="panel-1" class="scenario-panel" data-color="#E58425"></div>
-<div id="panel-2" class="scenario-panel" data-color="#C04A3A"></div>
-<div id="panel-3" class="scenario-panel" data-color="#AB86CE"></div>
+<div id="panel-0" class="scenario-panel active" data-color="#3F7BBB"></div>
+<div id="panel-1" class="scenario-panel" data-color="#3A7A32"></div>
+<div id="panel-2" class="scenario-panel" data-color="#AB86CE"></div>
+<div id="panel-3" class="scenario-panel" data-color="#E58425"></div>
 
-<!-- EDIT MODAL -->
 <div class="modal-overlay" id="modal">
   <div class="modal">
     <div class="modal-title" id="modal-title">Add Entry</div>
@@ -554,14 +497,21 @@
     </select>
     <label>Year</label>
     <select id="m-year">
-      <option>2025</option><option>2026</option><option>2027</option>
-      <option>2028</option><option>2029</option><option>2030</option>
-      <option>2031</option><option>2032</option><option>2033</option>
+      <option>2026</option><option>2027</option><option>2028</option>
+      <option>2029</option><option>2030</option><option>2031</option>
+      <option>2032</option><option>2033</option>
+    </select>
+    <label>Role</label>
+    <select id="m-role">
+      <option value="">— Select role —</option>
+      <option>Defense & Security Officials</option>
+      <option>Government & Institutional Executives</option>
+      <option>Educators, Cultural & Community Builders</option>
+      <option>Diplomats & Media Experts</option>
+      <option>Business & Philanthropic Leaders</option>
     </select>
     <label>Description</label>
     <textarea id="m-text" placeholder="Describe what happened..."></textarea>
-    <label>Role / Source</label>
-    <input type="text" id="m-role" placeholder="e.g. Government & Institutional" />
     <div class="modal-actions">
       <button class="btn-delete" id="btn-delete" onclick="deleteEntry()" style="display:none">Delete</button>
       <button class="btn-cancel" onclick="closeModal()">Cancel</button>
@@ -579,26 +529,23 @@
 
 <script>
 const SCENARIOS = [
-  { num: '01', name: 'Fulfilling Next Year in Jerusalem', color: '#5DC8A0' },
-  { num: '02', name: 'We Are Sparta', color: '#E58425' },
-  { num: '03', name: 'Regional Power, Fractured Society', color: '#C04A3A' },
-  { num: '04', name: 'Reliving Never Again, Again', color: '#AB86CE' },
+  { num: '01', name: 'Fulfilling Next Year in Jerusalem', color: '#3F7BBB' },
+  { num: '02', name: 'We Are Sparta', color: '#3A7A32' },
+  { num: '03', name: 'Regional Power, Fractured Society', color: '#AB86CE' },
+  { num: '04', name: 'Reliving Never Again, Again', color: '#E58425' },
 ];
 
-const YEARS = ['2025','2026','2027','2028','2029','2030','2031','2032','2033'];
-const ROLES = ['Defense & Security','Government & Institutional','Educators & Community','Diplomats & Media','Business & Philanthropic'];
+const YEARS = ['2026','2027','2028','2029','2030','2031','2032','2033'];
 
-// Data store — one array of entries per scenario
 let data = [[], [], [], []];
 
-// Load from localStorage if available
 try {
   const saved = localStorage.getItem('roi_timeline_data');
   if (saved) data = JSON.parse(saved);
 } catch(e) {}
 
 let currentScenario = 0;
-let editingEntry = null; // { scenarioIdx, entryIdx } or null for new
+let editingEntry = null;
 
 function save() {
   try { localStorage.setItem('roi_timeline_data', JSON.stringify(data)); } catch(e) {}
@@ -616,17 +563,14 @@ function renderPanel(idx) {
   const sc = SCENARIOS[idx];
   const entries = data[idx];
 
-  // Group by year
   const byYear = {};
   YEARS.forEach(y => byYear[y] = []);
   entries.forEach((e, i) => {
     if (byYear[e.year]) byYear[e.year].push({ ...e, idx: i });
   });
 
-  const hasAny = entries.length > 0;
-
   panel.innerHTML = `
-    <div class="scenario-header" style="position:relative">
+    <div class="scenario-header" style="position:relative;margin-bottom:48px;padding-bottom:32px;border-bottom:0.5px solid var(--border2);display:flex;align-items:flex-end;justify-content:space-between;gap:24px;">
       <div>
         <div style="font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;color:${sc.color};margin-bottom:8px">${sc.num}</div>
         <div class="scenario-name">${sc.name}</div>
@@ -643,7 +587,7 @@ function renderPanel(idx) {
     </div>
 
     <div class="timeline-section">
-      <div class="section-label">Timeline 2025 → 2033</div>
+      <div class="section-label">Timeline 2026 → 2033</div>
       <div class="timeline-track">
         <div class="year-axis">
           ${YEARS.map(y => `<div class="year-col"><div class="year-label">${y}</div></div>`).join('')}
@@ -680,15 +624,15 @@ function openModal(scenarioIdx, entryIdx = null) {
     document.getElementById('modal-title').textContent = 'Edit Entry';
     document.getElementById('m-type').value = e.type;
     document.getElementById('m-year').value = e.year;
-    document.getElementById('m-text').value = e.text;
     document.getElementById('m-role').value = e.role || '';
+    document.getElementById('m-text').value = e.text;
     document.getElementById('btn-delete').style.display = 'block';
   } else {
     document.getElementById('modal-title').textContent = 'Add Entry';
     document.getElementById('m-type').value = 'event';
     document.getElementById('m-year').value = '2026';
-    document.getElementById('m-text').value = '';
     document.getElementById('m-role').value = '';
+    document.getElementById('m-text').value = '';
     document.getElementById('btn-delete').style.display = 'none';
   }
 
@@ -708,15 +652,15 @@ function closeModal() {
 function saveEntry() {
   const type = document.getElementById('m-type').value;
   const year = document.getElementById('m-year').value;
-  const text = document.getElementById('m-text').value.trim();
   const role = document.getElementById('m-role').value.trim();
+  const text = document.getElementById('m-text').value.trim();
 
   if (!text) { document.getElementById('m-text').focus(); return; }
 
   if (editingEntry !== null) {
-    data[currentScenario][editingEntry] = { type, year, text, role };
+    data[currentScenario][editingEntry] = { type, year, role, text };
   } else {
-    data[currentScenario].push({ type, year, text, role });
+    data[currentScenario].push({ type, year, role, text });
   }
 
   save();
@@ -764,12 +708,10 @@ function loadJSON(event) {
   event.target.value = '';
 }
 
-// Close modal on overlay click
 document.getElementById('modal').addEventListener('click', function(e) {
   if (e.target === this) closeModal();
 });
 
-// Initial render
 SCENARIOS.forEach((_, i) => renderPanel(i));
 showScenario(0);
 </script>
